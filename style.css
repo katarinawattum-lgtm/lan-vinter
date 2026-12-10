@@ -2,12 +2,14 @@ body {
     background-color: rgb(165, 165, 165);
 }
 
+/* Header */
 header {
   background-color: #f1f1f1;
   padding: 10px;
   text-align: center;
 }
 
+/* top nav */
 .topnav {
   background-color: #333;
   overflow: hidden;
@@ -28,10 +30,11 @@ header {
 }
 
 .topnav a.active {
-  background-color: #04AA6D;
+  background-color: #a5a8a7;
   color: white;
 }
 
+/* seksions */
 section {
     background-color: #f1f1f1;
     padding: 20px;
