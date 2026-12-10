@@ -1,17 +1,17 @@
 body {
-    background-color: rgb(165, 165, 165);
+    background-color: #D62D2D;
 }
 
 /* Header */
 header {
-  background-color: #f1f1f1;
+  background-color: #35644A;
   padding: 10px;
   text-align: center;
 }
 
 /* top nav */
 .topnav {
-  background-color: #333;
+  background-color: #7FA08A;
   overflow: hidden;
 }
 
